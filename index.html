@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Research Survey</title>
+    <style>
+        * {
+        box-sizing: border-box;
+        }
+        .header {
+            padding: 10px;
+        }
+        .form {
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+            gap: 5px;
+        }
+        .fieldset {
+            display: flex;
+            flex-direction: column;
+            border: none;
+            padding: 0;
+            gap: 5px;
+        }
+        .fieldset label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .textarea {
+            height: 200px;
+            width: 100%;
+            resize: none;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1 style="margin: 0;">Market Research Survey</h1>
+        <p style="margin: 0;">Please take a few moments to complete this satisfaction survey.</p>
+    </header>
+    <hr>
+    <form method="POST" class="form">  
+        <label for="age"><strong>What is your age range?</strong></label>
+        <select id="age" name="age">
+            <option value="18-24">18-24</option>
+            <option value="25-34">25-34</option>
+            <option value="35-50">35-50</option>
+            <option value="50plus">50+</option>
+        </select>
+        <br>
+        <label for="income"><strong>What is your yearly income range?</strong></label>
+        <select id="income" name="income">
+            <option value="0-25k">$0 - $25,000</option>
+            <option value="25k-50k">$25,000 - $50,000</option>
+            <option value="50k-100k">$50,001 - $100,000</option>
+            <option value="100k+">$100,000+</option>
+        </select>
+        <br>
+        <fieldset class="fieldset">
+            <legend><strong>Gender</strong></legend>
+        <label> 
+            <input type="radio" id="male" name="gender" value="male" required>Male
+        </label>
+        <label> 
+            <input type="radio" id="female" name="gender" value="female">Female
+        </label> 
+        </fieldset>
+        <br>
+        <fieldset class="fieldset">
+            <legend><strong>Which of the following products have your purchased in the last 2 months. Please check all that apply.</strong></legend>
+        <label> 
+            <input type="checkbox" id="product-1" name="products" value="product-1" >Product 1
+        </label>
+        <label for="products"> 
+            <input type="checkbox" id="product-2" name="products" value="product-2" >Product 2
+        </label>
+        <label for="products"> 
+            <input type="checkbox" id="product-3" name="products" value="product-3" >Product 3
+        </label>   
+        </fieldset>
+        <br>
+         <fieldset class="fieldset">
+            <legend><strong>How often would you use our new product</strong></legend>
+        <label> 
+            <input type="radio" id="daily" name="frequency" value="daily" required>Daily
+        </label>
+        <label> 
+            <input type="radio" id="weekly" name="frequency" value="weekly">Weekly
+        </label> 
+         <label> 
+            <input type="radio" id="monthly" name="frequency" value="monthly">Monthly
+        </label> 
+        </fieldset>
+        <br>
+        <label for="payment"><strong>What would you pay for the new product?</strong>
+                $ <input type="text" id="payment" name="payment"> 
+        </label>  
+        <br>
+        <label for="features"><strong>What features would you like to see in the new product.</strong></label>
+        <textarea class="textarea" id="features" name="features"></textarea>
+        <br>
+        <table border="1">
+            <caption>
+                Please rate your level of agreement with the following statements.
+            </caption>
+            <thead> 
+                <tr>
+                    <td></td>
+                    <td>Strongly Disagree</td>
+                    <td>Disagree</td>
+                    <td>Agree</td>
+                    <td>Strongly Agree</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                <td>Our products are priced fairly.</td>
+                <td>
+                    <input type="radio" id="str-dis1" name="opinion1" value="strongly-disagree" required> 
+                    <label for="opinion1">1</label>
+                </td>
+                <td>
+                    <input type="radio" id="dis1" name="opinion1" value="disagree" required> 
+                    <label for="opinion1">2</label>
+                </td>
+                <td>
+                    <input type="radio" id="str-agr1" name="opinion1" value="agree" required> 
+                    <label for="opinion1">3</label>
+                </td>
+                <td>
+                    <input type="radio" id="str-agre1" name="opinion1" value="strongly-agree" required> 
+                    <label for="opinion1">4</label>
+                </td>
+                </tr>
+                <tr>
+                <td>Our products are high quality.</td>
+                <td>
+                    <input type="radio" id="str-dis2" name="opinion2" value="strongly-disagree" required> 
+                    <label for="opinion2">1</label>
+                </td>
+                <td>
+                    <input type="radio" id="dis2" name="opinion2" value="disagree" required> 
+                    <label for="opinion2">2</label>
+                </td>
+                <td>
+                    <input type="radio" id="str-agr2" name="opinion2" value="agree" required> 
+                    <label for="opinion2">3</label>
+                </td>
+                <td>
+                    <input type="radio" id="str-agre2" name="opinion2" value="strongly-agree" required> 
+                    <label for="opinion2">4</label>
+                </td>
+                </tr>
+                <tr>
+                <td>You would recommend our product to a friend or coworker.</td>
+                <td>
+                    <input type="radio" id="str-dis3" name="opinion3" value="strongly-disagree" required>
+                    <label for="opinion3">1</label>
+                </td>
+                <td>
+                    <input type="radio" id="dis3" name="opinion3" value="disagree" required>
+                    <label for="opinion3">2</label>
+                </td>
+                <td>
+                    <input type="radio" id="str-agr3" name="opinion3" value="agree" required>
+                    <label for="opinion3">3</label>
+                </td>
+                <td>
+                    <input type="radio" id="str-agre3" name="opinion3" value="strongly-agree" required>
+                    <label for="opinion3">4</label>
+                </td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <input type="submit" value="Send">
+    </form>
+</body>
+</html>
